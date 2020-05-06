@@ -8,17 +8,17 @@ Take a minute to play around resizing the screen or use the Chrome Dev Tools to 
 
 Before you start, make sure you have completed the [homework](https://github.com/NinaKWelch/homework_solution/wiki) first. If you have, open it in your code editor (VSCode).
 
-# HTML document
+# HTML Document
 
 Before we start adding features, let's go over the head section of our HTML document.
 
-Every HTML page starts with the **document type declaration**. This let's the browser know you’re using HTML5
+Every HTML page starts with the **document type declaration**. This lets the browser know you’re using HTML5.
 
 ```
 <!DOCTYPE html>
 ```
 
-The next element on and HTML documents should always be `html`. This is the root element for web pages. 
+The next element in HTML documents should always be `html`. This is the root element for web pages. 
 
 The `html` element **must** contain the `head` and `body` elements.
 
@@ -35,9 +35,9 @@ The `html` element **must** contain the `head` and `body` elements.
 
 The `lang` attribute tells the browser what language the **content** is written in. 
 
-## Head element
+## Head
 
-The `head` element contains information about the web page and it should always include a `title` element. This is what shows on the browser's title bar or a page's tab.
+The `head` element contains information about the web page and it should always include a `title` element. This is what shows on the browser's title bar or on a page's tab.
 
 You can also include a **meta description** that provides a brief summary of a web page. Search engines such as Google often display the meta description in search results.
 
@@ -48,12 +48,11 @@ You can also include a **meta description** that provides a brief summary of a w
 <head>
 ```
 
-We must also specify what [character set](https://www.w3schools.com/html/html_charset.asp) we are using. UTF-8 (Unicode) enables us to use characters from just about any human language.
+We must also specify what [character set](https://www.w3schools.com/html/html_charset.asp) we are using. By using UTF-8 (Unicode), we can include characters from just about any human language on our page.
 
-We also need to instruct the browser, how to display our responsive web page on mobile screens. We do this by [setting the viewport](https://www.w3schools.com/css/css_rwd_viewport.asp).
+Another important thing we need to do is to [set the viewport](https://www.w3schools.com/css/css_rwd_viewport.asp). This is essential for the correct scaling of our responsive web pages on mobile screens. 
 
-We can also allow a choice as to which version of Internet Explorer to use, but this is no longer recommended.
-
+You can also allow a choice as to which version of Internet Explorer to use, but this is no longer recommended.
 
 ```
 <head>

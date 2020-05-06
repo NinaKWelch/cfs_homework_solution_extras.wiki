@@ -97,9 +97,9 @@ Now that you are using _normalize.css_, you can remove `margin: 0;` from your `b
 
 ## Google Fonts
 
-You are not limited to using only [web safe fonts](https://www.w3schools.com/cssref/css_websafe_fonts.asp) for you `font-family` property. One good option is to use [Google Fonts](https://www.w3schools.com/cssref/css_websafe_fonts.asp).
+You are not limited to using only [web safe fonts](https://www.w3schools.com/cssref/css_websafe_fonts.asp) for you `font-family` property. One good option is to use Google Fonts.
 
-You can select the font/s you want to use either from the [list of Google Fonts at w3schools](https://www.w3schools.com/howto/howto_google_fonts.asp) or from [Google Fonts homepage](https://fonts.google.com/)
+You can select the font/s you want to use either from the [list of Google Fonts at w3schools](https://www.w3schools.com/howto/howto_google_fonts.asp) or from [Google Fonts homepage](https://fonts.google.com/).
 
 The benefit of using Google Fonts homepage is, you can select how many styles of each font you want to import and you also get suggestions about good combos - two fonts that go well together.
 
@@ -118,6 +118,94 @@ The benefit of using Google Fonts homepage is, you can select how many styles of
 Try adding more styles - you will notice the Load Time indicator will change form **fast** to **moderate** and finally to **slow**. This indicates that it will take your page longer to load and this can be an issue on mobile browsers.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588757651/googlefonts_1_gpyaio.png)
+
+6. Select **Embed**
+
+7. Copy the link and add it to the `head` of your document before the link to your `main.css`.
+
+```
+<head>
+  //...
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap">
+  <link rel="stylesheet" href="./css/main.css">
+<head>
+```
+
+8. Change your `font-family` property in `main.css`
+
+```
+font-family: 'Roboto', Arial, Helvetica, sans-serif;
+```
+
+Notice that the Google Fonts have **quotation marks**.
+
+You can also use a shorthand for font-family and font-size:
+
+```
+font: 16px 'Roboto', Arial, Helvetica, sans-serif;
+```
+
+### How to import more fonts
+
+1. Click on **Roboto** title on the Google Fonts homepage or go to https://fonts.google.com/specimen/Roboto
+
+2. Scroll **Popular Pairings with Roboto**
+
+3. Select **Open Sans** by clicking on the red plus button
+
+4. Click on the **Family Selected** tab at the bottom
+
+5. Select **Customize**
+
+6. Add one style: **bold 700**
+
+7. Select **Embed**
+
+8. Copy the link and replace the previous link in `main.css`.
+
+```
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:700|Roboto:400,700&display=swap">
+```
+
+Now, Open Sans bold lettering is also available to us to use. We will use it for the branding.
+
+There is one issue with imported fonts - when the page loads the text may flicker. This is called **Flash of Unstyled Text (FOUT)** and tehre are [different ways to manage it with styles](https://helpx.adobe.com/fonts/using/font-events.html).
+
+### How to prevent FOUT with a Web Font Loader
+
+Other way to prevent FOUT is to use a [Web Font Loader](https://github.com/typekit/webfontloader). For that we need some JavaScript.
+
+1. Remove the `link` to Google Fonts form the `head` element
+
+2. Add this script just before the body element's closing tag:
+
+```
+<body>
+  //...
+  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+</body>
+```
+
+3. Add this script to your `head` element before the stylesheets:
+
+```
+<head>
+  //...
+   <script>
+      WebFont.load({
+        google: {
+          families: ['Roboto', 'Open Sans']
+        }
+      });
+  </script>
+  <!-- stylesheets -->
+  //...
+</head>
+```
+
+By using the Web Font Loader, all the styles for an imported font will be available.
+
+
 
 # Let's add some new features to the Homepage!
 

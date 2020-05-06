@@ -63,8 +63,37 @@ You can also allow a choice as to which version of Internet Explorer to use, but
 <head>
 ```
 
+## Default styles
+
+You may have noticed that even if you do not add any styles to your HTML document the different elements will have some basic styles - the text inside the `h1` tag is larger that the text inside the `p` tag, or your `li` elements in a list will have numbers or bullet points.
+
+The reason why this is so has to do with the fact that each browser (Chrome, Safari, Firefox, Opera, IE, Edge and so on) has some default styles. 
+
+If you were to look at an HTML page without any styles on different browsers, the page would look slightly different depending on the browser you use. 
+
+The easiest way to make your page look exactly the same on all of the most popular browsers is to add a link to a stylesheet called [normalize.css](https://necolas.github.io/normalize.css/8.0.1/normalize.css) before the link to your `main.css`.
 
 ```
+<head>
+  //...
+  <! -- stylesheets -->
+  <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
+  <link rel="stylesheet" href="./css/main.css">
+<head>
+```
+
+Another option is to [download the stylesheet](https://necolas.github.io/normalize.css/) it and add it to your _css_ folder and then link it to your page.
+
+```
+<head>
+  //...
+  <! -- stylesheets -->
+  <link rel="stylesheet" href="./css/normalize.css">
+  <link rel="stylesheet" href="./css/main.css">
+<head>
+```
+
+Now that you are using _normalize.css_, you can remove `margin: 0;` from your `body` selector in `main.css`.
 
 
 # Let's add some new features to the Homepage!

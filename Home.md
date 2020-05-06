@@ -170,7 +170,7 @@ font: 16px 'Roboto', Arial, Helvetica, sans-serif;
 
 Now, **Open Sans** bold lettering is also available for us to use. We will use it for the branding.
 
-There is one issue with imported fonts. When the page loads the text may flicker. This is because the imported font is not immediately available when the page loads, so the web safe font is shown in its stead. 
+There is one issue with imported fonts. When the page loads the text may flicker. This is because the imported font is not immediately available when the page loads, so the web safe font is shown instead. 
 
 There are different ways to [optimise Google Fonts performance](https://www.smashingmagazine.com/2019/06/optimizing-google-fonts-performance/) and they include caching and hosting the font locally. 
 

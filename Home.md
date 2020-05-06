@@ -115,9 +115,10 @@ The benefit of using Google Fonts homepage is, you can select how many styles of
 
 5. Add two styles: **regular 400** and **bold 700**
 
-Try adding more styles - you will notice the Load Time indicator will change form **fast** to **moderate** and finally to **slow**. This indicates that it will take your page longer to load and this can be an issue on mobile browsers.
+Try adding more styles - you will notice the **Load Time** indicator will change form **fast** to **moderate** and finally to **slow**. This indicates that it will take your page longer to load and this can be an issue on mobile browsers.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588757651/googlefonts_1_gpyaio.png)
+***
 
 6. Select **Embed**
 
@@ -139,7 +140,7 @@ font-family: 'Roboto', Arial, Helvetica, sans-serif;
 
 Notice that the Google Fonts have **quotation marks**.
 
-You can also use a shorthand for font-family and font-size:
+You can also use `font` shorthand for `font-family` and `font-size`:
 
 ```
 font: 16px 'Roboto', Arial, Helvetica, sans-serif;
@@ -161,50 +162,24 @@ font: 16px 'Roboto', Arial, Helvetica, sans-serif;
 
 7. Select **Embed**
 
-8. Copy the link and replace the previous link in `main.css`.
+8. Copy the link and use it to replace the previous link
 
 ```
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:700|Roboto:400,700&display=swap">
 ```
 
-Now, Open Sans bold lettering is also available to us to use. We will use it for the branding.
+Now, **Open Sans** bold lettering is also available for us to use. We will use it for the branding.
 
-There is one issue with imported fonts - when the page loads the text may flicker. This is called **Flash of Unstyled Text (FOUT)** and tehre are [different ways to manage it with styles](https://helpx.adobe.com/fonts/using/font-events.html).
+There is one issue with imported fonts. When the page loads the text may flicker. This is because the imported font is not immediately available when the page loads, so the web safe font is shown in its stead. 
 
-### How to prevent FOUT with a Web Font Loader
+There are different ways to [optimise Google Fonts performance](https://www.smashingmagazine.com/2019/06/optimizing-google-fonts-performance/) and they include caching and hosting the font locally. 
 
-Other way to prevent FOUT is to use a [Web Font Loader](https://github.com/typekit/webfontloader). For that we need some JavaScript.
-
-1. Remove the `link` to Google Fonts form the `head` element
-
-2. Add this script just before the body element's closing tag:
+We won't get into that for now, but let's add one bit of code to the `head` element (above the link to Google Fonts) that can improve performance.
 
 ```
-<body>
-  //...
-  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
-</body>
+<!-- start loading Google fonts with the initial request -->
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 ```
-
-3. Add this script to your `head` element before the stylesheets:
-
-```
-<head>
-  //...
-   <script>
-      WebFont.load({
-        google: {
-          families: ['Roboto', 'Open Sans']
-        }
-      });
-  </script>
-  <!-- stylesheets -->
-  //...
-</head>
-```
-
-By using the Web Font Loader, all the styles for an imported font will be available.
-
 
 
 # Let's add some new features to the Homepage!

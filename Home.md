@@ -182,7 +182,45 @@ We won't get into that for now, but let's add one bit of code to the `head` elem
 ```
 ***
 
+## Font Awesome
+
+The other common feature of modern websites is icons. For example, social links are often best displayed as icon buttons.
+
+A good resource for icons is [Font Awesome](https://www.w3schools.com/icons/fontawesome_icons_intro.asp).
+
+1. Add a link to the `head` of your document before _main.css_, just like we did with Google Fonts.
+
+```
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+```
+
+2. Go to [Font Awesome website](https://fontawesome.com/icons?d=gallery)
+
+3. Select **Free** form the menu on the left
+
+4. Write 'Facebook' to the search bar
+
+5. Click on the first Facebook icon you see
+
+6. Copy the HTML snippet above the icon 
+
+![](https://res.cloudinary.com/ninaw/image/upload/v1588805793/fontawesome._1_lzex4j.png)
+
+You can use this HTML snippet anywhere on you page and style it just like you would style your text. 
+
+For example you could place is inside a link like so:
+
+```
+<a href="https://en-gb.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+```
+
+
 # Let's add some new features to the Homepage!
 
 ## Header
+
+![]()
+![]()
+![]()
+![]()
 

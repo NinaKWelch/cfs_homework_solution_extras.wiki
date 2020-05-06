@@ -65,9 +65,9 @@ You can also allow a choice as to which version of Internet Explorer to use, but
 
 ## Default styles
 
-You may have noticed that even if you do not add any styles to your HTML document the different elements will have some basic styles - the text inside the `h1` tag is larger that the text inside the `p` tag, or your `li` elements in a list will have numbers or bullet points.
+You may have noticed that even if you do not add any styles to your HTML document, the different elements will have some basic styles ie. the text inside the `h1` tag is larger that the text inside the `p` tag, or your `li` elements in a list will have numbers or bullet points.
 
-The reason why this is so has to do with the fact that each browser (Chrome, Safari, Firefox, Opera, IE, Edge and so on) has some default styles. 
+The reason why this is so has to do with the fact that each browser (Chrome, Safari, Firefox, Opera, IE, Edge and so on) has some [default styles](https://www.w3schools.com/cssref/css_default_values.asp). 
 
 If you were to look at an HTML page without any styles on different browsers, the page would look slightly different depending on the browser you use. 
 
@@ -82,7 +82,7 @@ The easiest way to make your page look exactly the same on all of the most popul
 <head>
 ```
 
-Another option is to [download the stylesheet](https://necolas.github.io/normalize.css/) it and add it to your _css_ folder and then link it to your page.
+Another option is to [download normalize.css](https://necolas.github.io/normalize.css/) and add it to your _css_ folder and then link it to your page.
 
 ```
 <head>

@@ -150,7 +150,7 @@ font: 16px 'Roboto', Arial, Helvetica, sans-serif;
 
 1. Click on **Roboto** title on the Google Fonts homepage or go to https://fonts.google.com/specimen/Roboto
 
-2. Scroll **Popular Pairings with Roboto**
+2. Scroll to **Popular Pairings with Roboto**
 
 3. Select **Open Sans** by clicking on the red plus button
 

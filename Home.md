@@ -93,8 +93,31 @@ Another option is to [download normalize.css](https://necolas.github.io/normaliz
 <head>
 ```
 
-Now that you are using _normalize.css_, you can remove `margin: 0;` from your `body` selector in `main.css`.
+Now that you are using _normalize.css_, you can remove `margin: 0;` from your `body` selector in `main.css` as that declaration is already included in _normalize.css_.
 
+## Google Fonts
+
+You are not limited to using only [web safe fonts](https://www.w3schools.com/cssref/css_websafe_fonts.asp) for you `font-family` property. One good option is to use [Google Fonts](https://www.w3schools.com/cssref/css_websafe_fonts.asp).
+
+You can select the font/s you want to use either from the [list of Google Fonts at w3schools](https://www.w3schools.com/howto/howto_google_fonts.asp) or from [Google Fonts homepage](https://fonts.google.com/)
+
+The benefit of using Google Fonts homepage is, you can select how many styles of each font you want to import and you also get suggestions about good combos - two fonts that go well together.
+
+### How to import fonts form Google Fonts homepage
+
+1. Go to [Google Fonts homepage](https://fonts.google.com/)
+
+2. Select **Roboto** by clicking on the red plus button
+
+3. Click on the **Family Selected** tab that appears at the bottom
+
+4. Select **Customize**
+
+5. Add two styles: **regular 400** and **bold 700**
+
+Try adding more styles - you will notice the Load Time indicator will change form **fast** to **moderate** and finally to **slow**. This indicates that it will take your page longer to load and this can be an issue on mobile browsers.
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588757651/googlefonts_1_gpyaio.png)
 
 # Let's add some new features to the Homepage!
 

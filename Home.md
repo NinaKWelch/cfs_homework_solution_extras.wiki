@@ -180,7 +180,7 @@ We won't get into that for now, but let's add one bit of code to the `head` elem
 <!-- start loading Google fonts with the initial request -->
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 ```
-
+***
 
 # Let's add some new features to the Homepage!
 

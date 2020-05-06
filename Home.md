@@ -213,9 +213,9 @@ For example you could place is inside a link like so:
 ```
 <a href="https://en-gb.facebook.com/"><i class="fab fa-facebook-f"></i></a>
 ```
+***
 
-
-# Let's add some new features to the Homepage!
+# Next, let's add some new features to the Homepage!
 
 ## Header
 

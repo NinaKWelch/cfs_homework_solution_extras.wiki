@@ -419,13 +419,15 @@ Let's embed a video to our media gallery on Page 2.
 
 6. Open _page2.html_
 
-7. Paste the link to the media gallery
+7. Paste the link inside the `div` with an `id` of `media`
 
-8. Remove the `width` and `height` attributes
+8. Remove the `width` and `height` attributes from the `iframe`
 
-9. Add a `title` attribute ie. "Whale Shark - BBC Planet Earth"
+9. Add a `title` attribute ie. "Whale Shark - BBC Planet Earth" to the `iframe`
 
 10. Wrap the `iframe` inside a `figure` element
+
+11. Add a caption to both videos using the `figcaption` element with a class of `text-center` - `figcaption` can be the first or last child of a `figure` element
 
 ```
 <div id="media" class="media-gallery">
@@ -438,23 +440,39 @@ Let's embed a video to our media gallery on Page 2.
       allowfullscreen
     >
     </iframe>
+    <figcaption class="text-center">Whale Shark documentary form BBC</figcaption>
   </figure>
 
   <figure>
     <video controls>
       <source src="../video/movie.mp4" type="video/mp4">
     </video>
+    <figcaption class="text-center">Construction toy demo</figcaption>
   </figure>
 </div><!-- end of media -->
 ```
 
-Because the `iframe` has so many attributes, I have stacked them for better readability.
+Because the `iframe` has so many attributes, I have stacked them for better readability. This wont affect how the page displays.
 
 11. Save your document
 
 12. Open _main.css_
 
-13. Add `.media-gallery iframe` CSS selector to `.media-gallery video` selector 
+13. Add new properties and values to `.media-gallery` CSS selector
+
+```
+/* MEDIA GALLERY */
+.media-gallery {
+    margin: 50px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+```
+
+By using the `flex-wrap: wrap;` declaration for the flex container, the videos stack on top of each other if necessary.  
+
+14. Add `.media-gallery iframe` CSS selector to `.media-gallery video` selector 
 
 ```
 .media-gallery video,
@@ -464,7 +482,7 @@ Because the `iframe` has so many attributes, I have stacked them for better read
 }
 ```
 
-14. Add `.media-gallery iframe` to media queries
+15. Add `.media-gallery iframe` to media queries
 
 ```
 /* LARGER SCREENS */
@@ -478,9 +496,10 @@ Because the `iframe` has so many attributes, I have stacked them for better read
 }
 ```
 
+16. Save your document and refresh the browser window
 
+Your video gallery should look like this:
 
-![]()
-![]()
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588824556/web_12_zxjkn1.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_400/v1588824542/mobile_3_rerdcg.png)
 ![]()
 ![]()

@@ -176,13 +176,12 @@ There are different ways to [optimise Google Fonts performance](https://www.smas
 
 We won't get into that for now, but let's add one bit of code to the `head` element (above the link to Google Fonts) that can improve performance.
 
-In any case, common fonts like Roboto and Open Sans are most likely already cached by your browser, so there will be no flicker once the website is live.
-
 ```
 <!-- start loading Google fonts with the initial request -->
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 ```
-***
+
+In any case, common fonts like Roboto and Open Sans are most likely already cached by your browser, so there will be no flicker once the website is live.
 
 ## Font Awesome
 

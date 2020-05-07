@@ -320,7 +320,7 @@ Let's add some social links to our footer element by using **Font Awesome icons*
 
 3. Add another `div` above the `p` element (both should be inside the enclosing `div`) and give it a class of `flex-container`
 
-4. Add links to Facebook and Instagram 
+4. Add links to Facebook and Instagram inside the inner `div`
 
 ```
 <footer class="flex-container">

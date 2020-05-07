@@ -352,7 +352,7 @@ The other option is to add a tooltip for when user hovers over the link. We can 
 </a>
 ```
 
-5. Replace the footer on _page2.html_ by copying and pasting the new code form _index.html_
+5. Copy the footer form _index.html_ to _page2.html_
 
 6. Save _index.html_ and _page2.html_
 
@@ -391,7 +391,7 @@ footer a.social-link:active {
 }
 ```
 
-Here, we are setting the values for `width`, `height`, `padding` and `font-size` properties in pixels as we want the buttons to be absolutely square and non-responsive. This way we can make them appear perfectly round by using the [border-radius](https://www.w3schools.com/cssref/css3_pr_border-radius.asp) property value of `50%`. 
+Here, we are setting the values for `width`, `height`, `padding` and `font-size` properties in **pixels** as we want the social links to be absolutely square and non-responsive. This way we can make them appear perfectly round by using the [border-radius](https://www.w3schools.com/cssref/css3_pr_border-radius.asp) property value of `50%`. 
 
 9. Save your document and refresh the browser window
 

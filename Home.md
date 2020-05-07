@@ -76,7 +76,7 @@ The easiest way to make your page look exactly the same on all of the most popul
 ```
 <head>
   //...
-  <! -- stylesheets -->
+  <!-- stylesheets -->
   <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
   <link rel="stylesheet" href="./css/main.css">
 <head>
@@ -87,7 +87,7 @@ Another option is to [download normalize.css](https://necolas.github.io/normaliz
 ```
 <head>
   //...
-  <! -- stylesheets -->
+  <!-- stylesheets -->
   <link rel="stylesheet" href="./css/normalize.css">
   <link rel="stylesheet" href="./css/main.css">
 <head>
@@ -215,10 +215,53 @@ For example you could place is inside a link like so:
 ```
 ***
 
-# Next, let's add some new features to the Homepage!
+### Before you continue, make sure to copy all the links we have added to the `head` of _page2.html_ as well.
+
+# Now we're all set to add some new features to the Homepage!
 
 ## Header
 
+A website needs a name and usually you find it in the top bar. 
+
+1. Add a link with a class of `brand` to `header` element in _index.html_
+
+2. Enclose the name of the website inside `h1` header element and place it inside the link.
+
+```
+<header class="topbar">
+  <a href="./index.html" class="brand"><h1>Homework</h1></a>
+  <nav class="main-navigation">
+     //...
+  </nav>
+</header>
+```
+
+3. Add the link to _page2.html_ as well (notice the additional period mark)
+
+```
+<a href="../index.html" class="brand"><h1>Homework</h1></a>
+```
+
+4. Save _index.html_ and _page2.html_
+
+5. Open _main.css_
+
+6. Add new CSS properties and values to `.topbar` selector
+
+```
+/* HEADER */
+.topbar {
+    //...
+    border-bottom: 1px solid #ff4000; /* adds a bottom border - optional */
+    display: flex;
+    justify-content: space-between; 
+    align-items: baseline;
+}
+```
+
+The topbar is now a **flex container** and the **flex items** within the container are spaced apart and aligned so that their baselines (the imaginary line upon which a line of text rests) match.
+
+7. Add 
 ![]()
 ![]()
 ![]()

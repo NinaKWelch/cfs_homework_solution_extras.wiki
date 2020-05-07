@@ -557,7 +557,15 @@ By using the `flex-wrap: wrap;` declaration for the flex container, the videos s
 }
 ```
 
-16. Save your document and refresh the browser window
+16. Remove the space between the video and it's parent element caused by default styling
+
+```
+.media-gallery video {
+    object-fit: none; 
+}
+```
+
+17. Save your document and refresh the browser window
 
 Your video gallery should look like this:
 

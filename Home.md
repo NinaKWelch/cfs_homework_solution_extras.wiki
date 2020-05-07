@@ -217,7 +217,7 @@ For example you could place is inside a link like so:
 
 ### Before you continue, make sure to copy all the links we have added to the `head` of _page2.html_ as well.
 
-# Now we're all set to add some new features to the Homepage!
+# We're all set! Let's add some new features!
 
 ## Header
 

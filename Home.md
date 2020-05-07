@@ -565,3 +565,9 @@ Your video gallery should look like this:
 ***
 
 # All done!
+
+## Links
+
+- [completed index.html](https://github.com/NinaKWelch/homework_solution_extras/blob/master/index.html)
+- [completed page2.html](https://github.com/NinaKWelch/homework_solution_extras/blob/master/pages/page2.html)
+- [completed main.css](https://github.com/NinaKWelch/homework_solution_extras/blob/master/css/main.css)

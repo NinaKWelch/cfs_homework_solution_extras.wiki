@@ -400,6 +400,85 @@ Your footer should look like this:
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588820432/web_11_skp7ee.png)
 ***
 
+## Media Gallery
+
+Very often the videos you see on websites are first uploaded to YouTube or other video-sharing platforms and then embedded to the websites using [HTML iframe](https://www.w3schools.com/html/html_iframe.asp).
+
+Let's embed a video to our media gallery on Page 2. 
+
+1. Go to https://www.youtube.com/watch?v=_B8qiqeDrI0
+
+2. Click on **Share** (below the video on the right)
+
+3. Select **Embed**
+
+4. Click **Copy** (bottom right)
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588822148/youtube_1_chavtn.png)
+***
+
+6. Open _page2.html_
+
+7. Paste the link to the media gallery
+
+8. Remove the `width` and `height` attributes
+
+9. Add a `title` attribute ie. "Whale Shark - BBC Planet Earth"
+
+10. Wrap the `iframe` inside a `figure` element
+
+```
+<div id="media" class="media-gallery">
+  <figure>
+    <iframe
+      title="Whale Shark - BBC Planet Earth"
+      src="https://www.youtube.com/embed/_B8qiqeDrI0"
+      frameborder="0"
+      allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    >
+    </iframe>
+  </figure>
+
+  <figure>
+    <video controls>
+      <source src="../video/movie.mp4" type="video/mp4">
+    </video>
+  </figure>
+</div><!-- end of media -->
+```
+
+Because the `iframe` has so many attributes, I have stacked them for better readability.
+
+11. Save your document
+
+12. Open _main.css_
+
+13. Add `.media-gallery iframe` CSS selector to `.media-gallery video` selector 
+
+```
+.media-gallery video,
+.media-gallery iframe {
+    width: 320px; 
+    height: 180px; 
+}
+```
+
+14. Add `.media-gallery iframe` to media queries
+
+```
+/* LARGER SCREENS */
+@media only screen and (min-width: 700px) {
+    //..
+    .media-gallery video,
+    .media-gallery iframe {
+        width: 480px;
+        height: 270px;
+    }
+}
+```
+
+
 
 ![]()
 ![]()

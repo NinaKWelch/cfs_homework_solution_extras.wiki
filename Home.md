@@ -246,7 +246,7 @@ A website needs a name and usually you find it in the top bar.
 
 5. Open _main.css_
 
-6. Add new CSS properties and values to `.topbar` selector
+6. Add new properties and values to `.topbar` CSS selector
 
 ```
 /* HEADER */
@@ -261,8 +261,35 @@ A website needs a name and usually you find it in the top bar.
 
 The topbar is now a **flex container** and the **flex items** within the container are spaced apart and aligned so that their baselines (the imaginary line upon which a line of text rests) match.
 
-7. Add 
-![]()
+7. Add these CSS selectors, properties and values:
+
+```
+a.brand {
+    margin-left: 30px; 
+    color: rgb(255, 64, 0); /* same as #ff4000 */
+}
+
+a.brand:hover,
+a.brand:active {
+    opacity: 0.7; /* same as rgba(255, 64, 0, 0.7) */
+}
+
+a.brand h1 {
+    text-transform: uppercase;
+    font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+    font-weight: 700; /* same as bold */
+    font-size: 1.2em;
+}
+```
+
+8. Save your document and refresh the browser window
+
+The topbar should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588815479/web_10_xdat7l.png)
+***
+
+
 ![]()
 ![]()
 ![]()

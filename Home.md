@@ -312,7 +312,7 @@ Your topbar should look like this:
 
 ## Footer
 
-Let's add some social links to our footer element by using Font Awesome icons.
+Let's add some social links to our footer element by using **Font Awesome icons**.
 
 1. Open _index.html_
 
@@ -397,7 +397,7 @@ Here, we are setting the values for `width`, `height`, `padding` and `font-size`
 
 Your footer should look like this:
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588820238/web_11_n6layk.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588820432/web_11_skp7ee.png)
 ***
 
 

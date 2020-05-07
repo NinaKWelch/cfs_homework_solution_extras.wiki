@@ -217,17 +217,17 @@ For example you could place is inside a link like so:
 
 ### Before you continue, make sure to copy all the links we have added to the `head` of _page2.html_ as well.
 
-# We're all set! Let's add some new features!
+# We're all set. Let's add some new features!
 
 ## Header
 
 A website needs a name and usually you find it in the top bar. 
 
-1. Go to _index.html_ 
+1. Open _index.html_ 
 
 2. Add a link with a class of `brand` to the `header` element 
 
-3. Enclose the name of the website inside `h1` header element and place it inside the link.
+3. Place the name of your website inside the link enclosed in an `h1` element
 
 ```
 <header class="topbar">
@@ -244,11 +244,21 @@ A website needs a name and usually you find it in the top bar.
 <a href="../index.html" class="brand"><h1>Homework</h1></a>
 ```
 
-5. Save _index.html_ and _page2.html_
+5. Replace the `h1` element used for the hero title with `h2`
 
-6. Open _main.css_
+This is important for the [semantic structure](https://www.w3schools.com/html/html5_semantic_elements.asp) of your page. You can always use the `font-size` property to make the text bigger:
 
-7. Add new properties and values to `.topbar` CSS selector
+```
+.hero div.text-center h2 {
+    font-size: 2em;
+}
+```
+
+6. Save _index.html_ and _page2.html_
+
+7. Open _main.css_
+
+8. Add new properties and values to `.topbar` CSS selector
 
 ```
 /* HEADER */
@@ -263,7 +273,7 @@ A website needs a name and usually you find it in the top bar.
 
 The topbar is now a **flex container** and the **flex items** within the container are spaced apart and aligned so that their baselines (the imaginary line upon which a line of text rests) match.
 
-8. Add these CSS selectors, properties and values:
+9. Add these CSS selectors, properties and values:
 
 ```
 a.brand {
@@ -284,7 +294,7 @@ a.brand h1 {
 }
 ```
 
-9. Save your document and refresh the browser window
+10. Save your document and refresh the browser window
 
 The topbar should look like this:
 

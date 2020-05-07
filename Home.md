@@ -238,13 +238,22 @@ A website needs a name and usually you find it in the top bar.
 </header>
 ```
 
-4. Add the link to _page2.html_ as well (notice the additional period mark)
+4. Remember to add the website name to _page2.html_ as well (notice the additional period mark)
 
 ```
 <a href="../index.html" class="brand"><h1>Homework</h1></a>
 ```
 
-5. Replace the `h1` element used for the hero title with `h2`
+5. Replace the `h1` element in the homepage hero with `h2`
+
+```
+<div class="hero flex-container">
+  <div class="text-center">
+     <h2>Welcome to my first HTML page!</h2>
+     //...
+  </div>
+</div><!-- end of hero -->
+```
 
 This is important for the [semantic structure](https://www.w3schools.com/html/html5_semantic_elements.asp) of your page. You can always use the `font-size` property to make the text bigger:
 
@@ -296,7 +305,7 @@ a.brand h1 {
 
 10. Save your document and refresh the browser window
 
-The topbar should look like this:
+Your topbar should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588815479/web_10_xdat7l.png)
 ***

@@ -500,6 +500,6 @@ By using the `flex-wrap: wrap;` declaration for the flex container, the videos s
 
 Your video gallery should look like this:
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588824556/web_12_zxjkn1.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_400/v1588824542/mobile_3_rerdcg.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588824556/web_12_zxjkn1.png)![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_400/v1588824542/mobile_3_rerdcg.png)
 ![]()
 ![]()

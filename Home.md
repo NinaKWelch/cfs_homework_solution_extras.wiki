@@ -244,30 +244,11 @@ A website needs a name and usually you find it in the top bar.
 <a href="../index.html" class="brand"><h1>Homework</h1></a>
 ```
 
-5. Replace the `h1` element in the homepage hero with `h2`
+5. Save _index.html_ and _page2.html_
 
-```
-<div class="hero flex-container">
-  <div class="text-center">
-     <h2>Welcome to my first HTML page!</h2>
-     //...
-  </div>
-</div><!-- end of hero -->
-```
+6. Open _main.css_
 
-This is important for the [semantic structure](https://www.w3schools.com/html/html5_semantic_elements.asp) of your page. You can always use the `font-size` property to make the text bigger:
-
-```
-.hero div.text-center h2 {
-    font-size: 2em;
-}
-```
-
-6. Save _index.html_ and _page2.html_
-
-7. Open _main.css_
-
-8. Add new properties and values to `.topbar` CSS selector
+7. Add new properties and values to `.topbar` CSS selector
 
 ```
 /* HEADER */
@@ -282,7 +263,7 @@ This is important for the [semantic structure](https://www.w3schools.com/html/ht
 
 The topbar is now a **flex container** and the **flex items** within the container are spaced apart and aligned so that their baselines (the imaginary line upon which a line of text rests) match.
 
-9. Add these CSS selectors, properties and values:
+8. Add these CSS selectors, properties and values:
 
 ```
 a.brand {
@@ -303,11 +284,90 @@ a.brand h1 {
 }
 ```
 
-10. Save your document and refresh the browser window
+9. Save your document and refresh the browser window
 
 Your topbar should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588815479/web_10_xdat7l.png)
+***
+
+## Hero
+
+**Call-to-action** (CTA) buttons are often used on websites and landing pages to prompt users. 
+
+Let's add one to our homepage, but first, let's replace the `h1` element in the homepage hero with `h2`.
+
+```
+<div class="hero flex-container">
+  <div class="text-center">
+     <h2>Welcome to my first HTML page!</h2>
+     //...
+  </div>
+</div><!-- end of hero -->
+```
+
+This is important for the [semantic structure](https://www.w3schools.com/html/html5_semantic_elements.asp) of your page. You can always use the `font-size` property in your CSS to make the text bigger:
+
+```
+.hero div.text-center h2 {
+    font-size: 2em;
+}
+```
+
+1. Add a `button` element under the hero text on the homepage with a text `Click me!`
+
+2. Add an `onclick` event to the `button` element with a value of `buttonAlert()`
+
+```
+<div class="hero flex-container">
+  <div class="text-center">
+     //...
+     <button onclick="buttonAlert()">Click me!</button>
+  </div>    
+</div><!-- end of hero -->
+```
+
+`onclick` is an [HTML DOM event](https://www.w3schools.com/jsref/dom_obj_event.asp) and `buttonAlert()` is a [JavaScript function](https://www.w3schools.com/js/js_functions.asp). When the button is clicked, the function will be executed.
+
+For the purposes of this exercise, we will use a very simple function that shows and alert with a "Thank you" text.
+
+3. Add a `script` tag just above the closing tag for the `body` with this function:
+
+```
+<body>
+  //...
+  <script>
+    function buttonAlert() {
+      alert("Thank you");
+    }
+  </script>
+</body>
+```
+
+4. Save your document
+
+5. Open _main.css_
+
+6. Add these CSS selectors, properties and values:
+
+```
+.hero button {
+    background-color: #ff4000; 
+    padding: 10px 15px;
+    color: white;
+}
+
+.hero button:hover,
+.hero button:active {
+    background-color: #ff8000;
+}
+```
+
+7. Save your document and refresh the browser window
+
+Your hero should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588827335/web_13_djjkbo.png)
 ***
 
 ## Footer

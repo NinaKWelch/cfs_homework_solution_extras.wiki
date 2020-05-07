@@ -310,8 +310,98 @@ Your topbar should look like this:
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588815479/web_10_xdat7l.png)
 ***
 
+## Footer
+
+Let's add some social links to our footer element by using Font Awesome icons.
+
+1. Open _index.html_
+
+2. Wrap the `p` element inside the `footer` element with a `div`
+
+3. Add another `div` above the `p` element (both should be inside the enclosing `div`) and give it a class of `flex-container`
+
+4. Add links to Facebook and Instagram 
+
+```
+<footer class="flex-container">
+  <div>
+    <div class="flex-container">
+      <a href="https://www.facebook.com" class="social-link" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://www.instagram.com" class="social-link" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>  
+    <p>Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
+  </div>
+</footer>
+```
+
+With [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/), you can have flex containers within other flex containers as was done here.
+
+The `aria-label` attribute for the `a` element has to do with [accessibility](https://www.w3schools.com/html/html_accessibility.asp). Our link contains **only icons** and no text, so we need to give some context about the link to people who use screen readers to navigate the web.
+
+Accessibility is an important topic and should always be considered.
+
+The other option is to add a tooltip for when user hovers over the link. We can do this by adding a `title` attribute:
+
+```
+<a href="https://www.facebook.com" class="social-link" title="Facebook">
+  <i class="fab fa-facebook-f"></i>
+</a>
+```
+
+5. Replace the footer on _page2.html_ by copying and pasting the new code form _index.html_
+
+6. Save _index.html_ and _page2.html_
+
+7. Open _main.css_
+
+8. Add these CSS selectors, properties and values:
+
+```
+footer a.social-link {
+    margin-right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #fff;
+    padding: 10px;
+    text-align: center;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+footer a.social-link:last-child {
+    margin-right: 0;
+}
+
+footer a.social-link .fa-facebook-f {
+    color: #3B5998; /* facebook brand color */
+}
+
+footer a.social-link .fa-instagram {
+    color: #fb3958; /* instagram brand color */
+}
+
+footer a.social-link:hover,
+footer a.social-link:active {
+    background-color: #ccc;
+}
+```
+
+Here, we are setting the values for `width`, `height`, `padding` and `font-size` properties in pixels as we want the buttons to be absolutely square and non-responsive. This way we can make them appear perfectly round by using the [border-radius](https://www.w3schools.com/cssref/css3_pr_border-radius.asp) property value of `50%`. 
+
+9. Save your document and refresh the browser window
+
+Your footer should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588820238/web_11_n6layk.png)
+***
+
 
 ![]()
 ![]()
 ![]()
-
+![]()

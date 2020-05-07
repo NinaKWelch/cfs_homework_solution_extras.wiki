@@ -223,9 +223,11 @@ For example you could place is inside a link like so:
 
 A website needs a name and usually you find it in the top bar. 
 
-1. Add a link with a class of `brand` to `header` element in _index.html_
+1. Go to _index.html_ 
 
-2. Enclose the name of the website inside `h1` header element and place it inside the link.
+2. Add a link with a class of `brand` to `header` element 
+
+3. Enclose the name of the website inside `h1` header element and place it inside the link.
 
 ```
 <header class="topbar">
@@ -236,17 +238,17 @@ A website needs a name and usually you find it in the top bar.
 </header>
 ```
 
-3. Add the link to _page2.html_ as well (notice the additional period mark)
+4. Add the link to _page2.html_ as well (notice the additional period mark)
 
 ```
 <a href="../index.html" class="brand"><h1>Homework</h1></a>
 ```
 
-4. Save _index.html_ and _page2.html_
+5. Save _index.html_ and _page2.html_
 
-5. Open _main.css_
+6. Open _main.css_
 
-6. Add new properties and values to `.topbar` CSS selector
+7. Add new properties and values to `.topbar` CSS selector
 
 ```
 /* HEADER */
@@ -261,7 +263,7 @@ A website needs a name and usually you find it in the top bar.
 
 The topbar is now a **flex container** and the **flex items** within the container are spaced apart and aligned so that their baselines (the imaginary line upon which a line of text rests) match.
 
-7. Add these CSS selectors, properties and values:
+8. Add these CSS selectors, properties and values:
 
 ```
 a.brand {
@@ -282,7 +284,7 @@ a.brand h1 {
 }
 ```
 
-8. Save your document and refresh the browser window
+9. Save your document and refresh the browser window
 
 The topbar should look like this:
 

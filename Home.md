@@ -225,7 +225,7 @@ A website needs a name and usually you find it in the top bar.
 
 1. Go to _index.html_ 
 
-2. Add a link with a class of `brand` to `header` element 
+2. Add a link with a class of `brand` to the `header` element 
 
 3. Enclose the name of the website inside `h1` header element and place it inside the link.
 

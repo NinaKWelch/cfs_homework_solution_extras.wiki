@@ -574,6 +574,10 @@ Your video gallery should look like this:
 
 # All done!
 
+## Demo
+
+https://ninakwelch.github.io/homework_solution_extras/
+
 ## Links
 
 - [completed index.html](https://github.com/NinaKWelch/homework_solution_extras/blob/master/index.html)
